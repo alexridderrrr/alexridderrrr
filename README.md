@@ -21,7 +21,7 @@ When I'm not on client work, I write **Minecraft plugins** in Java and run my ow
 
 **Web**: HTML, CSS, JavaScript, PHP
 
-**Back-end & tools**: Python, Java, Git, Linux servers
+**Back-end & tools**: Python, Java, Git, Cloudflare, Supabase.
 
 **On the side**: Minecraft plugins and server administration
 
