@@ -25,12 +25,6 @@ When I'm not on client work, I write **Minecraft plugins** in Java and run my ow
 
 **On the side**: Minecraft plugins and server administration
 
-## Links
-
-[![Website](https://img.shields.io/badge/Website-alexridder.be-000000?style=for-the-badge&logo=safari&logoColor=white)](https://alexridder.be)
-[![Email](https://img.shields.io/badge/Email-contact%40alexridder.be-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@alexridder.be)
-![Discord](https://img.shields.io/badge/Discord-alexridder-000000?style=for-the-badge&logo=discord&logoColor=white)
-
 ## Tech stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
@@ -44,13 +38,5 @@ When I'm not on client work, I write **Minecraft plugins** in Java and run my ow
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white)
-
-## GitHub stats
-
-<div align="center">
-
-username=alexridder&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&hide_border=false"/>
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%"/>
