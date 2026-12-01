@@ -49,8 +49,7 @@ When I'm not on client work, I write **Minecraft plugins** in Java and run my ow
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alexridder&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&hide_border=false"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexridder&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&border_color=ffffff&hide_border=false"/>
+username=alexridder&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&hide_border=false"/>
 
 </div>
 
