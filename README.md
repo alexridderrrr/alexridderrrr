@@ -11,17 +11,15 @@
 
 ## About me
 
-**Freelance web developer** based in Belgium.
+**Web developer** based in Belgium.
 
-I build custom websites for clients, from the first mockup to the deployment: PHP back-ends, admin panels, chatbots and Shopify stores.
+I build custom websites for clients, from the first mockup to the deployment: PHP back-ends, admin panels, chatbots.
 
 When I'm not on client work, I write **Minecraft plugins** in Java and run my own servers.
 
 ## What I do
 
 **Web**: HTML, CSS, JavaScript, PHP
-
-**E-commerce**: Shopify stores and themes
 
 **Back-end & tools**: Python, Java, Git, Linux servers
 
@@ -39,7 +37,6 @@ When I'm not on client work, I write **Minecraft plugins** in Java and run my ow
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-000000?style=for-the-badge&logo=shopify&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
 
